@@ -1,0 +1,172 @@
+{
+  "heading": "Subtraction from multiples of 10, 100 and 1000",
+  "topics": [
+    {
+      "heading": "Subtraction from multiples of 10, 100 and 1000",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "A rusted chest reads:<br>Subtract 10 from 7,840. What’s the new number?",
+    "options": [
+      { "text": "7,850" },
+      { "text": "7,830" },
+      { "text": "7,820" },
+      { "text": "7,810" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "To reveal the next path, they must decrease 9,620 by 100. What is the result?",
+    "options": [
+      { "text": "9,520" },
+      { "text": "9,620" },
+      { "text": "9,720" },
+      { "text": "9,420" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Subtract 1,000 from 6,800 to discover the next direction. What number do you get?",
+    "options": [
+      { "text": "7,800" },
+      { "text": "6,800" },
+      { "text": "5,800" },
+      { "text": "4,800" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "To open the ancient gate, what is 8,720 minus 20?",
+    "options": [
+      { "text": "8,740" },
+      { "text": "8,700" },
+      { "text": "8,680" },
+      { "text": "8,720" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Find the difference between 410 and 50 to light the torch.",
+    "options": [
+      { "text": "460" },
+      { "text": "350" },
+      { "text": "300" },
+      { "text": "360" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": "A lantern swings gently, revealing this clue:<br>What number do you get after subtracting 30 from 5,330?",
+    "options": [
+      { "text": "5,360" },
+      { "text": "5,300" },
+      { "text": "5,270" },
+      { "text": "5,330" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "A mirror glows with letters:<br>Find the difference between 4,190 and 100.",
+    "options": [
+      { "text": "4,090" },
+      { "text": "4,290" },
+      { "text": "4,100" },
+      { "text": "4,190" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "A carved compass speaks:<br>Decrease 670 by 100. What’s the result?",
+    "options": [
+      { "text": "770" },
+      { "text": "570" },
+      { "text": "470" },
+      { "text": "370" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "A locked box rattles and whispers:<br>Subtract 100 from 7,200 to reveal the next map piece.",
+    "options": [
+      { "text": "7,300" },
+      { "text": "7,100" },
+      { "text": "7,000" },
+      { "text": "6,200" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "A map piece glows in Maya’s hand:<br>Take 10 away from 6,650. What’s the new number?",
+    "options": [
+      { "text": "6,640" },
+      { "text": "6,660" },
+      { "text": "6,620" },
+      { "text": "6,670" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "A magic notebook flips its pages to reveal:<br>“Subtract 100 from 780 to find the key code.”<br>Mia claims the answer will be 680. Is it true or false?",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "A treasure lock hums softly:<br>“What number do you get when 1,000 is subtracted from 8,200?”<br>Ayan claims that the answer will be 7,200. Is it true or false?",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "A glowing rune etches a puzzle into the stone:<br>“Lena subtracts 1,000 from 10,450. What number does she get?”<br>In response to the above question, Ayan says that the answer will be 9,500, and Mia says that the answer will be 9,450. Who is right?",
+    "options": [
+      { "text": "Ayan" },
+      { "text": "Mia" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "A compass in Ayan’s hand vibrates:<br>“Find the difference between 8,870 and 100.”<br>In response to the above question, Ayan says that the answer will be 8,700, and Mia says that the answer will be 7,870.",
+    "options": [
+      { "text": "Ayan" },
+      { "text": "Mia" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": "A secret door glows and asks:<br>“What number do you get when 10 is subtracted from 5,250?”<br>In response to the above question, Ayan says that the answer will be 5,220, and Mia says that the answer will be 5,240.",
+    "options": [
+      { "text": "Ayan" },
+      { "text": "Mia" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
